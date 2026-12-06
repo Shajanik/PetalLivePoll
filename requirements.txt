@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+motor
+redis
+argon2-cffi
+pyjwt
+httpx
+python-dotenv
